@@ -36,18 +36,18 @@ Watchbill Generating app, intended for US Navy sailors.
 
   
   1.D. Settings
+  
+       1.D.1. Can be reached by clicking the gear-shaped icon in the upper right.
     
-    1.D.1. Can be reached by clicking the gear-shaped icon in the upper right.
+       1.D.2. "App Settings" Allows to change the name of the command, the aesthetic theme of the app, add or remove signature blocks that will populate in printoffs, clear historical watchbills, enable or disable autosave, and import or export a .json document that will save the state of the app, and can be imported into the app on another browser or computer.
     
-    1.D.2. "App Settings" Allows to change the name of the command, the aesthetic theme of the app, add or remove signature blocks that will populate in printoffs, clear historical watchbills, enable or disable autosave, and import or export a .json document that will save the state of the app, and can be imported into the app on another browser or computer.
+       1.D.3. "Audits" allows you to change retention periods, and contains the audit logs. The audit logs currently track every change to quals or leave entires. These can be exported as a CSV.
     
-    1.D.3. "Audits" allows you to change retention periods, and contains the audit logs. The audit logs currently track every change to quals or leave entires. These can be exported as a CSV.
+       1.D.4. Truthfully, these audits mostly exist to prevent those with less integrity from preventing their edition to the watchbill by removing their quals before populating a watchbill; or, by adding their own leave days, generating the watchbill, then deleting those leave days. This would prevent them from being assigned watch.
     
-    1.D.4. Truthfully, these audits mostly exist to prevent those with less integrity from preventing their edition to the watchbill by removing their quals before populating a watchbill; or, by adding their own leave days, generating the watchbill, then deleting those leave days. This would prevent them from being assigned watch.
+       1.D.5. These audits are not foolproof by any means, as they're stored locally on the user's computer. I am not expecting most sailors to be technically savvy enough to do hid or scrub them.
     
-    1.D.5. These audits are not foolproof by any means, as they're stored locally on the user's computer. I am not expecting most sailors to be technically savvy enough to do hid or scrub them.
-    
-    1.D.6. "Help and Contacts" no explanation required.
+       1.D.6. "Help and Contacts" no explanation required.
 
 
 2. Recommendations:
